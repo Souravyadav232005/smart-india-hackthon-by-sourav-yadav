@@ -1,0 +1,121 @@
+/* src/components/Transaction.css */
+.transaction-container {
+  min-height: 100vh;
+  background: #f7fafc;
+  padding: 1rem;
+}
+
+.transaction-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding: 1rem;
+  background: white;
+  border-radius: 12px;
+}
+
+.back-btn {
+  background: #e2e8f0;
+  color: #4a5568;
+  padding: 8px 16px;
+  margin-right: 1rem;
+}
+
+.back-btn:hover {
+  background: #cbd5e0;
+}
+
+.transaction-form,
+.confirmation-section {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.submit-btn,
+.confirm-btn {
+  background: #48bb78;
+  color: white;
+  padding: 12px;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.submit-btn:hover:not(:disabled),
+.confirm-btn:hover:not(:disabled) {
+  background: #38a169;
+}
+
+.cancel-btn {
+  background: #e53e3e;
+  color: white;
+  padding: 12px;
+  flex: 1;
+  margin-right: 1rem;
+}
+
+.cancel-btn:hover {
+  background: #c53030;
+}
+
+.fraud-warning {
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.fraud-warning.high-risk {
+  background: #fed7d7;
+  color: #c53030;
+  border-left: 4px solid #c53030;
+}
+
+.fraud-warning.medium-risk {
+  background: #feebcb;
+  color: #dd6b20;
+  border-left: 4px solid #dd6b20;
+}
+
+.transaction-details {
+  background: #f7fafc;
+  padding: 1rem;
+  border-radius: 8px;
+  margin: 1rem 0;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.detail-row:last-child {
+  border-bottom: none;
+}
+
+.fraud-info {
+  background: #ebf8ff;
+  padding: 1rem;
+  border-radius: 8px;
+  margin: 1rem 0;
+}
+
+.risk-score {
+  font-weight: 600;
+  color: #2b6cb0;
+  margin-bottom: 0.5rem;
+}
+
+.risk-reasons {
+  font-size: 0.9rem;
+  color: #4a5568;
+}
+
+.confirmation-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+}
